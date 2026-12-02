@@ -1,0 +1,4 @@
+# make.fun kit files (never committed)
+kit.json
+*.tar.gz
+*-kit/
